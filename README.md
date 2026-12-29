@@ -15,18 +15,27 @@ Composites of a piezoelectric and a piezomagnetic phase turn magnetic into elect
 - `paper/multiferroic_coupling_ceiling_v1.pdf`: the paper (v1, 45 pages).
 - `paper/multiferroic_coupling_ceiling_v1.tex`: its LaTeX source.
 - `paper/fig1_universal_ceiling.pdf, paper/fig2_hsw_and_shapes.pdf, paper/fig4_dynamic_kk_and_exp.pdf, paper/fig3_3d_gpu_homogenization.pdf`: the figures.
+- `lean/`: Lean 4 (`v4.37.1`) formalization (`RegistryChallenge.lean`, `RegistrySolution.lean`, `PrintAxioms.lean`, `CLAIM_MAP.tsv`, `WHAT_TO_READ.md`, `scripts/check.sh`).
+- `LICENSE`: copyright and licensing terms.
 - `SHA256SUMS`: checksums of the files.
+
+## Lean 4 verification
+
+Lean 4 source: https://github.com/david44hello/paper_multiferroic_coupling_ceiling/tree/main/lean
+
+The `lean/` folder contains a Lean 4 (`v4.37.1`) formalization of parts of Master Lemma 0, Theorems 1–5, and Proposition 3.1 (checked with Lean 4, `nanoda`, and `lake comparator`), including the statement file `RegistryChallenge.lean`, proof entrypoint `RegistrySolution.lean`, `PrintAxioms.lean`, claim map `CLAIM_MAP.tsv`, reading guide `WHAT_TO_READ.md`, and standalone verification script `scripts/check.sh`. Eighteen conditional headline statements compile with no custom axioms in Lean's abstract Hilbert-space and matrix-operator formulation; the complete paper statements of Master Lemma 0, Proposition 3.1, and Theorems 1–5 remain unproved in Lean. Abstract consequences of the continuum, representation, and intermediate steps of this paper's own proof (background references: Brezis 2011, Ciarlet 2013, Lieb–Loss 2001, Kato 1995, Reed–Simon 1980, Ekeland–Temam 1999, Willis 1977, Milton 2002, Osborn 1945, Landau–Lifshitz–Pitaevskii 1984, Gesztesy–Tsekanovskii 2000, Bernland et al. 2011) are supplied as explicit typed hypotheses and structure fields rather than proved in this repository (summarized in [`lean/README.md`](https://github.com/david44hello/paper_multiferroic_coupling_ceiling/blob/main/lean/README.md); read each Lean declaration and its referenced definitions for every hypothesis).
 
 ## License
 
-- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The paper (`paper/`) and Lean 4 formalization (`lean/`): Copyright (C) Dave Goel 2026–now. All rights reserved. See [`LICENSE`](https://github.com/david44hello/paper_multiferroic_coupling_ceiling/blob/main/LICENSE).
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-29 17:57:05 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #982205** (`2026-12-29 19:19:59 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_multiferroic_coupling_ceiling/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_multiferroic_coupling_ceiling/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-29 17:57:05 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #982205** (`2026-12-29 19:19:59 UTC`)
+- **`lean_v1`** — [`timestamps/lean_v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_multiferroic_coupling_ceiling/blob/main/timestamps/lean_v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/lean_v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_multiferroic_coupling_ceiling/blob/main/timestamps/lean_v1/SHA256SUMS.txt) (22 files: `lean/`) | RFC 3161 (DigiCert): `2026-12-29 22:33:26 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-29 22:33 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 

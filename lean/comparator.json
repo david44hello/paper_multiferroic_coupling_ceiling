@@ -1,0 +1,30 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "MultiferroicCeiling.paper_lemma0_a_pointwise",
+    "MultiferroicCeiling.paper_lemma0_a_homog_duality",
+    "MultiferroicCeiling.paper_lemma0_b_elastic_schur",
+    "MultiferroicCeiling.paper_lemma0_c_port_contraction",
+    "MultiferroicCeiling.paper_theorem1_ac_and_prop31",
+    "MultiferroicCeiling.paper_theorem1_b_limiting_sharpness",
+    "MultiferroicCeiling.paper_theorem2_a_clamping_and_shear",
+    "MultiferroicCeiling.paper_theorem2_b_substrate_shunting",
+    "MultiferroicCeiling.paper_theorem2_b_clad_stack_sharpness",
+    "MultiferroicCeiling.paper_theorem2_ci_rigid_22_annihilation",
+    "MultiferroicCeiling.paper_theorem2_cii_rigid_13_convergence",
+    "MultiferroicCeiling.paper_theorem3_12_hsw_enclosures",
+    "MultiferroicCeiling.paper_theorem3_3_i_single_port_shunting",
+    "MultiferroicCeiling.paper_theorem3_3_parasitic_shunting",
+    "MultiferroicCeiling.paper_theorem4_ab_finite_body",
+    "MultiferroicCeiling.paper_theorem5_ab_causal_sum_rules",
+    "MultiferroicCeiling.paper_theorem5_frozen_lattice_and_passivity",
+    "MultiferroicCeiling.paper_theorem5_c_unitary_cayley"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

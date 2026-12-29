@@ -1,0 +1,50 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+public import RegistrySolution
+
+@[expose] public section
+
+#check @MultiferroicCeiling.paper_lemma0_a_pointwise
+#print axioms MultiferroicCeiling.paper_lemma0_a_pointwise
+#check @MultiferroicCeiling.paper_lemma0_a_homog_duality
+#print axioms MultiferroicCeiling.paper_lemma0_a_homog_duality
+#check @MultiferroicCeiling.paper_lemma0_b_elastic_schur
+#print axioms MultiferroicCeiling.paper_lemma0_b_elastic_schur
+#check @MultiferroicCeiling.paper_lemma0_c_port_contraction
+#print axioms MultiferroicCeiling.paper_lemma0_c_port_contraction
+#check @MultiferroicCeiling.paper_theorem1_ac_and_prop31
+#print axioms MultiferroicCeiling.paper_theorem1_ac_and_prop31
+#check @MultiferroicCeiling.paper_theorem1_b_limiting_sharpness
+#print axioms MultiferroicCeiling.paper_theorem1_b_limiting_sharpness
+#check @MultiferroicCeiling.paper_theorem2_a_clamping_and_shear
+#print axioms MultiferroicCeiling.paper_theorem2_a_clamping_and_shear
+#check @MultiferroicCeiling.paper_theorem2_b_substrate_shunting
+#print axioms MultiferroicCeiling.paper_theorem2_b_substrate_shunting
+#check @MultiferroicCeiling.paper_theorem2_b_clad_stack_sharpness
+#print axioms MultiferroicCeiling.paper_theorem2_b_clad_stack_sharpness
+#check @MultiferroicCeiling.paper_theorem2_ci_rigid_22_annihilation
+#print axioms MultiferroicCeiling.paper_theorem2_ci_rigid_22_annihilation
+#check @MultiferroicCeiling.paper_theorem2_cii_rigid_13_convergence
+#print axioms MultiferroicCeiling.paper_theorem2_cii_rigid_13_convergence
+#check @MultiferroicCeiling.paper_theorem3_12_hsw_enclosures
+#print axioms MultiferroicCeiling.paper_theorem3_12_hsw_enclosures
+#check @MultiferroicCeiling.paper_theorem3_3_i_single_port_shunting
+#print axioms MultiferroicCeiling.paper_theorem3_3_i_single_port_shunting
+#check @MultiferroicCeiling.paper_theorem3_3_parasitic_shunting
+#print axioms MultiferroicCeiling.paper_theorem3_3_parasitic_shunting
+#check @MultiferroicCeiling.paper_theorem4_ab_finite_body
+#print axioms MultiferroicCeiling.paper_theorem4_ab_finite_body
+#check @MultiferroicCeiling.paper_theorem5_ab_causal_sum_rules
+#print axioms MultiferroicCeiling.paper_theorem5_ab_causal_sum_rules
+#check @MultiferroicCeiling.paper_theorem5_frozen_lattice_and_passivity
+#print axioms MultiferroicCeiling.paper_theorem5_frozen_lattice_and_passivity
+#check @MultiferroicCeiling.paper_theorem5_c_unitary_cayley
+#print axioms MultiferroicCeiling.paper_theorem5_c_unitary_cayley
+#print axioms MultiferroicCeiling.witnessE_ne_zero
+#print axioms MultiferroicCeiling.witness_blockPortOperator_coupling_pos
+#print axioms MultiferroicCeiling.witness_MEContinuumSystem_aField_ne_zero
+#print axioms MultiferroicCeiling.witness_MEContinuumSystem_bField_ne_zero
+#print axioms MultiferroicCeiling.witness_causalSpectralMeasure_alpha_ne_zero
+#print axioms MultiferroicCeiling.witness_singleFreqViscoelastic_active_ne_zero
+#print axioms MultiferroicCeiling.witness_finiteBodySystem_active_ne_zero
